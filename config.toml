@@ -100,22 +100,11 @@ relativeURLs = false
 #     weight = 40
 [[menu.main]]
     parent = "epidemic-signals"
-    name = "Indicator Download"
-    url = "/covidcast/export"
-    weight = 5
-[[menu.main]]
-    parent = "epidemic-signals"
     name = "Indicator Documentation"
     url = "https://cmu-delphi.github.io/delphi-epidata/api/covidcast_signals.html"
     weight = 6
     [menu.main.params]
         external = true
-
-[[menu.main]]
-    parent = "epidemic-signals"
-    name = "Indicator Availability, Coverage & Latency"
-    url = "/covidcast/indicator-status"
-    weight = 8
 [[menu.main]]
     parent = "epidemic-signals"
     identifier = "ctis"
