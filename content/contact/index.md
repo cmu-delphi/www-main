@@ -1,8 +1,8 @@
 ---
 title: Contact Delphi
 linkTitle: Contact Us
-seoTitle: "Delphi: Contact Us"
-description: Questions, collaboration opportunities, data requests, and technical support — our team is here to help. Find the right way to connect with us.
+seoTitle: "Delphi Group: Contact Us"
+description: Contact the Delphi Group for general inquiries, faculty collaborations, internships, volunteering, data source suggestions, technical support, and API key requests.
 type: contact
 layout: contact
 aliases:
@@ -46,7 +46,7 @@ options:
   description: Request an [API key](https://cmu-delphi.github.io/delphi-epidata/api/api_keys.html) to bypass Epidata API rate limits and inform initiatives that support users.
   links:
   - text: Request an API key
-    url: https://api.delphi.cmu.edu/epidata/admin/registration_form
+    url: https://docs.google.com/forms/d/e/1FAIpQLSe5i-lgb9hcMVepntMIeEo8LUZUMTUnQD3hbrQI3vSteGsl4w/viewform
   - text: Request key removal
-    url: https://api.delphi.cmu.edu/epidata/admin/removal_request
+    url: https://docs.google.com/forms/d/e/1FAIpQLSff30tsq4xwPCoUbvaIygLSMs_Mt8eDhHA0rifBoIrjo8J5lw/viewform
 ---
