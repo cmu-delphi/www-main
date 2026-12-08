@@ -102,7 +102,7 @@ pak::pkg_install("cmu-delphi/epidatr@dev")
 
 The Delphi API requires a (free) API key for full functionality. To generate
 your key, register for a pseudo-anonymous account
-[here](https://delphi.cmu.edu/contact/) and see more
+[here](https://api.delphi.cmu.edu/epidata/admin/registration_form) and see more
 discussion on the [general API
 website](https://cmu-delphi.github.io/delphi-epidata/api/api_keys.html). The
 `epidatr` client will automatically look for this key in the environment
