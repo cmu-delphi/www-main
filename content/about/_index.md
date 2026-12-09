@@ -26,7 +26,7 @@ layout: about
 
 **Our target users:**
 - CDC, state and local public health agencies (STLTs)
-  - Although our long term goal is global, our near-term focus is the U.S.)
+  - Although our long term goal is global, our near-term focus is the U.S.
 - The epi-forecasting research community
 - The healthcare industry
 - Other public, private and government organizations
