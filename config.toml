@@ -244,12 +244,13 @@ relativeURLs = false
         external = true
 
 [params]
+    title = "Delphi Research Group"
     description = "Developing the Theory and Practice of Epidemiological Forecasting"
     mission = "To develop the theory and practice of epidemic detection, tracking and forecasting, and their use in decision making, both public and private.  Our vision is to make this technology as useful as weather forecasting is today."
     apiUrl = "https://cmu-delphi.github.io/delphi-epidata"
     toolUrl = "/tools/"
     twitter = "CmuDelphi"
-    feedbackForm = "https://docs.google.com/forms/d/e/1FAIpQLSeIeOJtrAhdOriEyiRY7LkpQX8DZBY19dl6De8l56Q9CZhmxw/viewform?usp=pp_url&entry.1245962748="
+    feedbackForm = "https://delphi.cmu.edu/contact/"
     feedbackLikelihoodMobile = 0.2
     feedbackLikelihoodDesktop = 1
     feedbackDelayMin = 45  # in sec
