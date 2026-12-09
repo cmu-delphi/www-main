@@ -87,3 +87,13 @@
 
 {{- with .Params.locale }}<meta property="og:locale" content="{{ . }}" />{{ end }}
 {{- with .Site.Params.title }}<meta property="og:site_name" content="{{ . }}" />{{ end }}
+{{ if .IsHome }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Delphi Research Group",
+  "url": "https://delphi.cmu.edu/"
+}
+</script>
+{{ end }}
