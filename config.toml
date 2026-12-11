@@ -250,7 +250,6 @@ relativeURLs = false
     apiUrl = "https://cmu-delphi.github.io/delphi-epidata"
     toolUrl = "/tools/"
     twitter = "CmuDelphi"
-    feedbackForm = "https://delphi.cmu.edu/contact/"
     feedbackLikelihoodMobile = 0.2
     feedbackLikelihoodDesktop = 1
     feedbackDelayMin = 45  # in sec
