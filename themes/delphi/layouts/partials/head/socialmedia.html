@@ -2,11 +2,11 @@
   {{- with .Params.seoTitle -}}
     {{ . }}
   {{- else -}}
-    {{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}
+    {{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Params.title | default .Site.Title }}{{ end }}
   {{- end -}}
 </title>
-<meta name="twitter:title" content="{{ .Title }}" />
-<meta property="og:title" content="{{ .Title }}" />
+<meta name="twitter:title" content="{{ .Params.seoTitle | default .Title }}" />
+<meta property="og:title" content="{{ .Params.seoTitle | default .Title }}" />
 
 <meta
   name="description"
@@ -87,3 +87,13 @@
 
 {{- with .Params.locale }}<meta property="og:locale" content="{{ . }}" />{{ end }}
 {{- with .Site.Params.title }}<meta property="og:site_name" content="{{ . }}" />{{ end }}
+{{ if .IsHome }}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Delphi Research Group",
+      "url": "https://delphi.cmu.edu/"
+    }
+  </script>
+{{ end }}
