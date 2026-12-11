@@ -1,5 +1,6 @@
 ---
 title: DELPHI
+seoTitle: Delphi Research Group
 description: Developing the Theory and Practice of Epidemiological Forecasting
 layout: landing
 

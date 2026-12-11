@@ -1,7 +1,7 @@
 ---
 title: Contact Delphi
 linkTitle: Contact Us
-seoTitle: "Delphi: Contact Us"
+seoTitle: "Contact Us | Delphi Research Group"
 description: Questions, collaboration opportunities, data requests, and technical support — our team is here to help. Find the right way to connect with us.
 type: contact
 layout: contact
